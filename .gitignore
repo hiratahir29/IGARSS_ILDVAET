@@ -1,0 +1,24 @@
+@"
+# LaTeX build files
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# Compiled paper (keeps Figures/PDF)
+IGARSS2027LaTeXTemplate/*.pdf
+
+# macOS junk
+.DS_Store
+__MACOSX/
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+"@ | Set-Content -Encoding ascii .gitignore
